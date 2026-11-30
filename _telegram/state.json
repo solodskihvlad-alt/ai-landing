@@ -55,6 +55,10 @@
     "2026-11-29/evening": {
       "post_id": "nov24-a08",
       "status": "sent"
+    },
+    "2026-11-30/evening": {
+      "post_id": "nov24-a10",
+      "status": "sending"
     }
   },
   "posts": {
@@ -127,6 +131,10 @@
       "slot": "2026-11-29/evening",
       "status": "sent",
       "message_id": 33
+    },
+    "nov24-a10": {
+      "slot": "2026-11-30/evening",
+      "status": "sending"
     }
   }
 }
