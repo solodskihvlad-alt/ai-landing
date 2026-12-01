@@ -59,6 +59,10 @@
     "2026-11-30/evening": {
       "post_id": "nov24-a10",
       "status": "sent"
+    },
+    "2026-12-01/morning": {
+      "post_id": "telegram-03",
+      "status": "sending"
     }
   },
   "posts": {
@@ -136,6 +140,10 @@
       "slot": "2026-11-30/evening",
       "status": "sent",
       "message_id": 34
+    },
+    "telegram-03": {
+      "slot": "2026-12-01/morning",
+      "status": "sending"
     }
   }
 }
