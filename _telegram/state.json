@@ -63,6 +63,10 @@
     "2026-12-01/morning": {
       "post_id": "telegram-03",
       "status": "sent"
+    },
+    "2026-12-02/morning": {
+      "post_id": "week01-morning",
+      "status": "sending"
     }
   },
   "posts": {
@@ -145,6 +149,10 @@
       "slot": "2026-12-01/morning",
       "status": "sent",
       "message_id": 35
+    },
+    "week01-morning": {
+      "slot": "2026-12-02/morning",
+      "status": "sending"
     }
   }
 }
