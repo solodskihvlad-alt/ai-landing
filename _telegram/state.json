@@ -74,7 +74,7 @@
     },
     "2026-12-04/evening": {
       "post_id": "nov24-a12",
-      "status": "sending"
+      "status": "sent"
     }
   },
   "posts": {
@@ -170,7 +170,8 @@
     },
     "nov24-a12": {
       "slot": "2026-12-04/evening",
-      "status": "sending"
+      "status": "sent",
+      "message_id": 38
     }
   }
 }
