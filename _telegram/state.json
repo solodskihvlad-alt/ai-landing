@@ -79,6 +79,10 @@
     "2026-12-05/evening": {
       "post_id": "nov24-a14",
       "status": "sent"
+    },
+    "2026-12-17/morning": {
+      "post_id": "week03-morning",
+      "status": "sending"
     }
   },
   "posts": {
@@ -181,6 +185,10 @@
       "slot": "2026-12-05/evening",
       "status": "sent",
       "message_id": 39
+    },
+    "week03-morning": {
+      "slot": "2026-12-17/morning",
+      "status": "sending"
     }
   }
 }
