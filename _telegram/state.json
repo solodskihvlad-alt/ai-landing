@@ -98,7 +98,7 @@
     },
     "2026-12-22/morning": {
       "post_id": "week07-morning",
-      "status": "sending"
+      "status": "sent"
     }
   },
   "posts": {
@@ -224,7 +224,8 @@
     },
     "week07-morning": {
       "slot": "2026-12-22/morning",
-      "status": "sending"
+      "status": "sent",
+      "message_id": 44
     }
   }
 }
