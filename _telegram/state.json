@@ -111,6 +111,10 @@
     "2026-12-25/morning": {
       "post_id": "nov24-a05",
       "status": "sent"
+    },
+    "2026-12-26/morning": {
+      "post_id": "nov24-a07",
+      "status": "sending"
     }
   },
   "posts": {
@@ -253,6 +257,10 @@
       "slot": "2026-12-25/morning",
       "status": "sent",
       "message_id": 47
+    },
+    "nov24-a07": {
+      "slot": "2026-12-26/morning",
+      "status": "sending"
     }
   }
 }
