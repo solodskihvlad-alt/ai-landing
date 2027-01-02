@@ -123,6 +123,10 @@
     "2026-12-30/morning": {
       "post_id": "nov24-a11",
       "status": "sending"
+    },
+    "2027-01-02/morning": {
+      "post_id": "nov24-a13",
+      "status": "sending"
     }
   },
   "posts": {
@@ -278,6 +282,10 @@
     },
     "nov24-a11": {
       "slot": "2026-12-30/morning",
+      "status": "sending"
+    },
+    "nov24-a13": {
+      "slot": "2027-01-02/morning",
       "status": "sending"
     }
   }
