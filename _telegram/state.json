@@ -126,7 +126,7 @@
     },
     "2027-01-02/morning": {
       "post_id": "nov24-a13",
-      "status": "sending"
+      "status": "sent"
     }
   },
   "posts": {
@@ -286,7 +286,8 @@
     },
     "nov24-a13": {
       "slot": "2027-01-02/morning",
-      "status": "sending"
+      "status": "sent",
+      "message_id": 50
     }
   }
 }
